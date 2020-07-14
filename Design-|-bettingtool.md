@@ -22,10 +22,10 @@ We believe that the multi-objective evolutionary algorithms are one of the best 
 
 ## Related Designs:
 
-* [Extractor](Design-|-Extractor.md)
-* [Processor](Design-|-Processor.md)
-* [Web App Server](Design-|-Web-App-Server.md)
-* [Web App Client](Design-|-Web-App-Client.md)
+* [Extractor](Design-|-Extractor)
+* [Processor](Design-|-Processor)
+* [Web App Server](Design-|-Web-App-Server)
+* [Web App Client](Design-|-Web-App-Client)
 
 # Alternatives
 * TBD
